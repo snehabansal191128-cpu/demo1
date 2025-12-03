@@ -1,0 +1,46 @@
+
+#div1{ height:100px;
+width:100px;
+padding:25px;
+
+background-color: aqua;
+
+align-self: flex-start;
+
+
+}
+
+#div2{ height:100px;
+width:100px;
+padding:25px;
+
+background-color:palevioletred;
+align-self: center;
+
+
+}
+
+#div3{ height:100px;
+width:100px;
+padding:25px;
+
+background-color:orange;
+align-self: flex-end;
+
+}
+#container{ height:600px;
+width:600px;
+padding:25px;
+
+background-color:antiquewhite;
+display:flex;
+flex-direction:row;
+justify-content:space-between;
+
+
+}
+
+
+
+
+
